@@ -1,2 +1,2 @@
 // 自動生成ファイル（scripts/make_today.py）
-window.KION_TODAY = {"date": "2026-11-29", "label": "11月29日", "weekday": "日", "tmax": 12.0, "tmin": 7.2, "dmax": -3.3, "dmin": -0.7, "headline": "11月29日の大阪：最高 12.0℃（平年比 -3.3℃）・最低 7.2℃（平年比 -0.7℃）"};
+window.KION_TODAY = {"date": "2026-12-01", "label": "12月1日", "weekday": "火", "tmax": 20.2, "tmin": 8.9, "dmax": 5.3, "dmin": 1.3, "headline": "12月1日の大阪：最高 20.2℃（平年比 +5.3℃）・最低 8.9℃（平年比 +1.3℃）"};
